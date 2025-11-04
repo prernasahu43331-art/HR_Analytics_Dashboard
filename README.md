@@ -69,13 +69,6 @@ The dataset contains typical HR-related fields such as:
 
 ---
 
-## 🧑‍💼 Author
-**Prerna Sahu**  
-📧 *[Add your email if you’d like]*  
-💼 *Data Analyst | Power BI Enthusiast*  
-
----
-
 ## 🏁 Conclusion
 This HR Analytics Dashboard helps organizations:
 - Monitor key HR performance indicators  
